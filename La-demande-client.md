@@ -13,7 +13,7 @@ Chaleureux, humain, dynamique
 Adultes aimant les animaux.
 
 # L'objectif
-Créer un site internet pour :
+Créer un site internet** mobile first** pour :
 * Faire connaitre l'association
 * Donner envie d'adopter
 * Récolter des dons
