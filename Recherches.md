@@ -5,7 +5,7 @@
 * [Le refuge de Aline et Anda](https://refugedealinaetanda.wixsite.com/sabineadoptionchiens/)
 
 # Persona et expérience map
-
+![persona](https://user-images.githubusercontent.com/79091120/111617353-49c67180-87e3-11eb-98e0-d7221780ca15.jpg)
 
 # Tri de carte / user mind
 
