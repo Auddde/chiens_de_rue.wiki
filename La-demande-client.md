@@ -22,3 +22,4 @@ Créer un site internet pour :
 * Photos d'animaux
 * texte 
 * logo
+* Call to action pour les dons
