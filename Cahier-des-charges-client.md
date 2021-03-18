@@ -13,15 +13,33 @@ Chaleureux, humain, dynamique
 Adultes aimant les animaux.
 
 # L'objectif
-Créer un site internet **mobile first** pour :
+Créer un site internet **mobile first**, en langue FR, pour :
 * Faire connaitre l'association
 * Donner envie d'adopter
 * Récolter des dons
 
 Le site internet devra être conçu en html5 et CSS3, sous **Bootstrap**.
 
-# Quel contenu ?
-* Photos d'animaux
-* texte 
-* logo
-* Call to action pour les dons
+# Contenu ?
+* Contenu : Textes, images, vidéos
+* Création: OUI (logo)
+* Retouches images : OUI (20)
+* call to actions
+
+# Fonctionnalités attendues 
+* Formulaire
+* Newsletters
+* Outil de tri 
+
+# Plan du site
+Plan du site à déterminer avec l'équipe UX
+
+# Charte graphique
+* non existante
+* Création d'un design sur mesure
+
+# SEO
+à optimiser pour le référencement
+
+# Marketing 
+Integrer les Réseaux sociaux
