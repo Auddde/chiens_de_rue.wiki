@@ -4,3 +4,11 @@
 Etude de cas :<br>
 *  [https://www.assowof.com/](Assowolf)
 * [Le refuge de Aline et Anda](https://refugedealinaetanda.wixsite.com/sabineadoptionchiens/)
+
+# Persona
+
+# Experience Map
+
+# Tri de carte / user mind
+
+# Planche tendance
