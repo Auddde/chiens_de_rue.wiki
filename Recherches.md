@@ -8,7 +8,9 @@ Etude de cas, deux associations venant en aide aux chiens de Roumanie :
 # Persona 
 ![persona](https://user-images.githubusercontent.com/79091120/111617353-49c67180-87e3-11eb-98e0-d7221780ca15.jpg)
 
-# Tri de carte / user mind
+# Mind map
+Permettant de cerner une ébauche d'arborescence
+![map](https://user-images.githubusercontent.com/79091120/111639624-b483a700-87fb-11eb-95ed-0a633c26a984.jpg)
 
 # Planche tendance
 * Des couleurs marronées oranges VS couleurs complémentaires bleues
