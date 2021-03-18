@@ -1,4 +1,4 @@
 # PROJET CHIEN DE RUE
 
 1. [Cahier des charges client](https://github.com/Auddde/chien_de_rue/wiki/Cahier-des-charges-client)
-2. [Recherches](https://github.com/Auddde/chien_de_rue/wiki/Recherches)
+2. [Recherches UX](https://github.com/Auddde/chien_de_rue/wiki/Recherches)
