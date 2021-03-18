@@ -5,9 +5,8 @@ Etude de cas :<br>
 *  [https://www.assowof.com/](Assowolf)
 * [Le refuge de Aline et Anda](https://refugedealinaetanda.wixsite.com/sabineadoptionchiens/)
 
-# Persona
+# Persona et expérience map
 
-# Experience Map
 
 # Tri de carte / user mind
 
