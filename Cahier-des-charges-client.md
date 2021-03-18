@@ -18,6 +18,8 @@ Créer un site internet **mobile first** pour :
 * Donner envie d'adopter
 * Récolter des dons
 
+Le site internet devra être conçu en html5 et CSS3, sous **Bootstrap**.
+
 # Quel contenu ?
 * Photos d'animaux
 * texte 
